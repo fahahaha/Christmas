@@ -101,8 +101,6 @@
   .theme[aria-pressed="true"] { border-color: var(--accent); background: rgba(255,233,168,.13); }
   .seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .seg button[aria-pressed="true"] { border-color: var(--accent); background: rgba(255,233,168,.16); color: #fff8e3; }
-  .credit-note { margin: 14px 2px 2px; font-size: 11.5px; line-height: 1.7; color: rgba(245,236,215,.52); }
-  .credit-note a { color: rgba(255,233,168,.85); text-decoration: none; border-bottom: 1px dotted rgba(255,233,168,.5); }
   /* ---------- footer hints ---------- */
   .hint {
     position: fixed; z-index: 4; left: 50%; transform: translateX(-50%);
@@ -112,16 +110,6 @@
     opacity: 0; transition: opacity 1.4s ease 1s;
   }
   body.lit .hint { opacity: 1; }
-  .credit {
-    position: fixed; z-index: 5; right: 16px;
-    bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)) + 12px);
-    font-size: 11.5px; letter-spacing: .06em;
-  }
-  .credit a {
-    color: rgba(245,236,215,.55); text-decoration: none; display: inline-block; padding: 8px 2px;
-    transition: color .2s;
-  }
-  .credit a:hover { color: var(--accent); }
   /* ---------- loader ---------- */
   #loader {
     position: fixed; inset: 0; z-index: 10; display: grid; place-items: center;
@@ -143,8 +131,7 @@
       bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)) + 12px);
       max-height: 62vh; overflow-y: auto;
     }
-    .hint { font-size: 11px; letter-spacing: .14em; bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)) + 44px); }
-    .credit { right: 0; left: 0; text-align: center; bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)) + 4px); }
+    .hint { font-size: 11px; letter-spacing: .14em; bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)) + 16px); }
   }
 </style>
 </head>
@@ -180,15 +167,9 @@
     <button data-q="mid" aria-pressed="false">标准</button>
     <button data-q="high" aria-pressed="false">精细</button>
   </div>
-  <p class="credit-note">
-    独立复刻作品，灵感来源：
-    <a href="https://github.com/zwxll/galaxy-christmas-tree" target="_blank" rel="noopener">zwxll/galaxy-christmas-tree</a>
-    （作者 GitHub: zwxll，抖音号 Vvxxx1223）。效果为重新实现，未使用原项目源码与素材。
-  </p>
 </section>
 
 <p class="hint" id="hint">拖拽旋转 · 滚轮 / 双指缩放 · 点击撒星光</p>
-<p class="credit">✦ 灵感来源：<a href="https://github.com/zwxll/galaxy-christmas-tree" target="_blank" rel="noopener">zwxll/galaxy-christmas-tree</a> ✦</p>
 
 <div id="loader"><div><div class="star">✦</div><p id="loaderText">正在点亮星河…</p></div></div>
 
